@@ -1,0 +1,30 @@
+# Core Data Science Libraries
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+catboost
+
+# NLP
+nltk
+sentence-transformers
+
+# Model Persistence
+joblib
+
+# Web Framework
+streamlit
+
+# Data Download
+kaggle
+
+# Utilities
+python-dotenv
+tqdm
